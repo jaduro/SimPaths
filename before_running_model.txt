@@ -1,0 +1,7 @@
+Delete the following files:
+input/input.mv.db
+input/tax_donor_population_UK.csv
+
+Deleting the following files may be optional (it seems they are overriden):
+input/DatabaseCountryYear.xlxs
+input/EUROMODpolicySchedule.xlsx
